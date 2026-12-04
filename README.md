@@ -2,7 +2,7 @@
 
 **Official Website:** [https://omnitools.net/](https://omnitools.net/)
 
-OmniTools is a free, fast, browser-based utility suite offering **368+ client-side tools** across finance, PDF & document editing, media conversion, education, SEO, and software development — with **zero signups** and **100% privacy** (files and inputs stay inside your browser).
+OmniTools is a free, fast, browser-based utility suite offering **500+ client-side tools** across finance, PDF & document editing, media conversion, education, SEO, and software development — with **zero signups** and **100% privacy** (files and inputs stay inside your browser).
 
 ---
 
@@ -22,7 +22,7 @@ Use **OmniTools.net** directly in your browser or install our official Android a
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download_OmniTools_App-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=net.omnitools.app)
 [![Visit Website](https://img.shields.io/badge/Website-OmniTools.net-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://omnitools.net)
 
-- **Web Suite (360+ Free Tools):** https://omnitools.net
+- **Web Suite (500+ Free Tools):** https://omnitools.net
 - **Official Android App (`net.omnitools.app`):** https://play.google.com/store/apps/details?id=net.omnitools.app
 ---
 
